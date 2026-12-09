@@ -3,7 +3,7 @@ title: Roast Chicken Legs
 date: 2014-08-10 01:18:00 -500
 categories: [chicken,legs,colombian,oven,roasted]
 tags: ['roast chicken legs', 'colombian style']
-——-
+---
 
 # INGREDIENTS
 
