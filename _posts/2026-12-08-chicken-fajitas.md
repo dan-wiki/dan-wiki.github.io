@@ -26,7 +26,7 @@ tags: [fajitas, chicken, marinade, lime juice, cast iron, grill, bell pepper, on
 
 **To serve**
 
-- Tortillas
+- [homemade]({% post_url 2026-12-08-tortillas %}) tortillas
 - Cheese
 - Salsa
 
