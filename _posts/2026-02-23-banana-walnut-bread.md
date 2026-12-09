@@ -1,13 +1,14 @@
 ---
+layout: post
 title: Banana Walnut Bread (5 or 7 Banana Version)
-date: 2026-02-25 08:30:00 -500
+date: 2026-02-23 08:30:00 -500
 categories: [baking, bread, american]
 tags: ['banana', 'walnut', 'quick bread', 'loaf', 'dessert', 'breakfast', 'oven', 'butter', 'sugar', 'eggs', 'flour']
 ---
 
-## Ingredients
+### Ingredients
 
-### For 5 Bananas (1 Large 9x5-inch Loaf)
+#### For 5 Bananas (1 Large 9x5-inch Loaf)
 
 - 5 ripe bananas, mashed (≈2 cups)
 - 1⅔ cups (333 g) white sugar
@@ -24,7 +25,7 @@ tags: ['banana', 'walnut', 'quick bread', 'loaf', 'dessert', 'breakfast', 'oven'
 
 ---
 
-### For 7 Bananas (1 Extra-Large 10x5-inch Loaf)
+#### For 7 Bananas (1 Extra-Large 10x5-inch Loaf)
 
 - 7 ripe bananas, mashed (≈2¾ cups)
 - 2⅓ cups (467 g) white sugar
@@ -41,7 +42,7 @@ tags: ['banana', 'walnut', 'quick bread', 'loaf', 'dessert', 'breakfast', 'oven'
 
 ---
 
-## Instructions (Same Method for Both Sizes)
+### Instructions (Same Method for Both Sizes)
 
 1. **Preheat oven** to 325°F (165°C). Grease the appropriate loaf pan generously or line with parchment paper.  
    *Do not fill pans more than ¾ full to prevent overflow.*
@@ -65,7 +66,7 @@ tags: ['banana', 'walnut', 'quick bread', 'loaf', 'dessert', 'breakfast', 'oven'
 
 ---
 
-## Success Tips
+### Success Tips
 
 - Use very dark, soft bananas for the sweetest flavor.
 - Always test the exact center -- larger loaves require the full baking time.
