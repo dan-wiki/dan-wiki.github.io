@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Fried Chicken"
-date: 2025-08-05
+date: 2025-07-05
 categories: [chicken, fried, american]
 tags: [fried chicken, skillet, deep fryer, pressure fryer, comfort food, spices, southern, lard]
 ---
