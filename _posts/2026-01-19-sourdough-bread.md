@@ -95,6 +95,18 @@ tags: [starter, levain, fermentation, artisan, whole wheat, banneton, dutch oven
 
 ---
 
+## Baking: Ceramic Baker (Emile Henry)
+
+Ceramic can't take the same thermal shock as cast iron, so it uses lower temps and a gentler preheat.
+
+1. Do not preheat the ceramic in a cold oven like the Dutch oven method. Instead, place the empty ceramic baker on the middle rack and preheat the oven to 450°F for 30 minutes with the baker inside.  
+2. Dust, flip, and score the loaf the same as steps 2–4 above, then place it on parchment paper into the baker. (Use oven mitts.)  
+3. Bake 40 minutes at 450°F with the lid on, with an ice cube for steam.  
+4. Remove the lid and reduce temp to 425°F. Bake another 5–10 minutes, or until internal temperature reaches 205–210°F.  
+5. Let rest 1 hour before slicing, same as the Dutch oven version.
+
+---
+
 ## Notes/Troubleshooting
 - Total time: ~24-36 hours, including waits; active time ~1-2 hours.  
 - If dough is too sticky: Reduce water slightly next time (e.g., by 20–30g for easier handling) or ensure proper folding for structure.  
