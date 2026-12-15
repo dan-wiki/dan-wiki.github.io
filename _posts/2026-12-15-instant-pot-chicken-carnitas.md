@@ -13,10 +13,11 @@ tags: [carnitas, chicken quarters, instant pot, cumin, oregano, cinnamon, orange
 - 2 cinnamon sticks
 - 3-4 smashed garlic cloves
 - 1 bay leaf
+- 1 tsp whole black peppercorns, tossed in with the cinnamon sticks and bay leaf and fished out after cooking
 - 1 tbsp cumin
 - 1 tbsp dried oregano
 - 1.5 tsp salt
-- Enough liquid to come halfway up the chicken (orange juice or 50/50 orange juice and chicken stock)
+- Use half a cup to one cup of liquid (orange juice or chicken stock), just enough to deglaze and build steam, since the chicken releases its own juices.
 
 ---
 
