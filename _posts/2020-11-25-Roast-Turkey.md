@@ -64,7 +64,7 @@ tags: ['thanksgiving','turkey', 'onion', 'lemon', 'apple', 'rosemary', 'thyme', 
 1.  If the turkey is frozen: Thaw in the fridge, 24 hours for every 5 pounds of Turkey. I like to give myself 1 extra day, just to be safe.
 2.  Remove the thawed turkey from the fridge 1 hour before roasting, to let it come to room temperature.
 3.  Place fresh chopped vegetables on the bottom of the pan to act as a rack to elevate the turkey. Use 4-5 ribs of celery and 4 large carrots, roughly chopped.
-4.  Adjust your oven rack so the turkey will sit in the center of the oven. Preheat oven to 325F degrees convection roast.
+4.  Adjust your oven rack so the turkey will sit in the center of the oven. Preheat oven to 275F degrees convection roast.
 5.  Make the herb butter by combining room temperature butter, minced garlic, salt, pepper, one tablespoon fresh chopped rosemary, one tablespoon fresh chopped thyme, and half a tablespoon of fresh chopped sage. (You'll use the remaining fresh herbs for stuffing inside the cavity of the turkey)
 6.  Remove turkey from packaging and remove the neck and giblets from the inside the cavities of the bird and place in the bottom of the pan.
 7.  Spread all mirepoix ingredients across the bottom of the pan.
@@ -74,8 +74,8 @@ tags: ['thanksgiving','turkey', 'onion', 'lemon', 'apple', 'rosemary', 'thyme', 
 12. Stuff it with the quartered lemon, onion and apple and leftover herbs.
 13. Use your fingers to loosen and lift the skin above the breasts (on the top of the turkey) and smooth a few tablespoons of the herb butter underneath.
 14. Tuck the wings of the turkey underneath the turkey and set the turkey on a roasting rack inside a roasting pan.
-15. LID ON: Roast convection at 300F for about 13 minutes per pound. It is best to keep digital thermometers in the two areas for the whole cooking time.
-16. LID OFF: Take the lid off around 150F and raise heat to 325F
+15. LID ON: Roast convection at 275F for about 13 minutes per pound. It is best to keep digital thermometers in the two areas for the whole cooking time.
+16. LID OFF: Take the lid off within the last hour, around 150F, and bump the heat to 425F on the regular (non-convection) bake setting to crisp the skin.
 17. Remove the turkey from the oven once it reaches 170 degrees.
 18. Allow turkey to rest for 20-30 minutes before carving.
 19. Remove the next and giblets and cut up that meat for the gravy.
