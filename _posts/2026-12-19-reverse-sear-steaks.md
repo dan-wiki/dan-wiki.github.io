@@ -26,6 +26,8 @@ tags: [steak, reverse sear, tri-tip, hanger steak, skirt steak, cast iron, coffe
 
 *Shared method for tri-tip and hanger steak. Skirt steak is too thin for reverse sear; see the Skirt section below.*
 
+Convection roast dials typically run about 25 degrees hotter than they read. If your oven only has a convection roast setting, either set the dial to 250°F and accept the slightly lower effective temp, or set it to 275°F and start checking internal temps about 5 minutes early.
+
 1. **Season**
 
    Season generously with kosher salt and black pepper (or coffee-ancho rub on the tri-tip) at least 30 minutes before cooking, uncovered in the fridge if time allows.
